@@ -1,0 +1,18 @@
+body{margin:0;background:#fff;color:#1C2430;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}
+main{max-width:700px;margin:0 auto;padding:36px 18px 64px}
+h1,h2{font-weight:700}
+header{display:flex;align-items:center;gap:16px;border-top:4px solid #1C2430;border-bottom:1px solid #1C2430;padding:18px 0;margin-bottom:18px}
+header img{width:68px;height:68px;border-radius:15px;flex:none}
+h1{font-size:clamp(20px,5.6vw,27px);line-height:1.4;margin:0;word-break:keep-all}
+h1 small{display:block;font-size:.62em}
+h2{font-size:20px;margin:40px 0 10px;padding-bottom:6px;border-bottom:1px solid #1C2430}
+h3{font-size:16px;margin:20px 0 4px}
+p{margin:.5em 0}
+ol,ul{padding-left:1.4em}
+a{color:#1D4F91}
+.mail{font-weight:700}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
+.shots img{width:100%;border-radius:12px;display:block;border:1px solid #D0D5DC}
+footer{margin-top:48px;font-size:12px;color:#5C6470}
+.more{text-align:center;margin-top:28px;font-size:14px}
